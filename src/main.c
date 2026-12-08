@@ -25,23 +25,23 @@ int main(void){
 
         }else if(strcmp(cmd, "EXISTS") == 0){
             if(avlset_exists(set, key)){
-                printf("TRUE\n");
+                printf("true\n");
             }else{
-                printf("FALSE\n");
+                printf("false\n");
             }
 
         }else if(strcmp(cmd, "NEXT") == 0){
             if(avlset_next(set, key, &result)){
                 printf("%d\n", result);
             }else{
-                printf("NONE\n");
+                printf("none\n");
             }
 
         }else if(strcmp(cmd, "PREV") == 0){
             if(avlset_prev(set, key, &result)){
                 printf("%d\n", result);
             }else{
-                printf("NONE\n");
+                printf("none\n");
             }
         }
     }
